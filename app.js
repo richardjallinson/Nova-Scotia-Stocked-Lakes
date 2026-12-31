@@ -45,7 +45,7 @@ const I18N={
   parksNearNote:"Straight-line distance to the park entrance. Only provincial camping parks and the two national parks are listed. See park shows the stocked waters around it.",
   // Survey / species-presence wording. Three distinct facts — see speciesGap().
   fishPresentHead:"Fish in this lake",
-  fishPresentSub:"From Nova Scotia’s hatchery stocking records, 1976 to 2025, and its fish survey records. Most surveys are from the 1970s and 1980s, so the fish may have changed. Not a complete list of what lives here.",
+  fishPresentSub:"From Nova Scotia’s hatchery stocking records, 1976 to 2025, and its fish survey records. The stocking file has no records for 2017 and 2018. Most surveys are from the 1970s and 1980s, so the fish may have changed. Not a complete list of what lives here.",
   fishPresentSeparate:"Separate from the stocking history below.",
   fishPresentTap:"Tap one for a link to the current rules.",
   // The netting-survey card. It sits next to "Fish species present" and was
@@ -62,7 +62,7 @@ const I18N={
   metaUnidentified:"Not identified to species",
   speciesRecordedOne:"species recorded",
   speciesRecordedMany:"species recorded",
-  maxDepth:"Maximum depth",depthMaxOnly:"Nova Scotia’s lake survey gives about {max} ft at the deepest point.",depthNote:"Depth from the Nova Scotia Lake Survey. Many surveys are decades old and water levels change, so treat it as a guide.",meanDepth:"Mean depth",surfaceArea:"Surface area",
+  maxDepth:"Maximum depth",depthMaxOnly:"Nova Scotia’s lake survey gives about {max} at the deepest point.",depthNote:"Depth from the Nova Scotia Lake Survey. Many surveys are decades old and water levels change, so treat it as a guide.",meanDepth:"Mean depth",surfaceArea:"Surface area",
   waterClarity:"Water clarity",thermalRegime:"Thermal regime",
   // Status and progress lines
   loadingData:"Loading Nova Scotia data…",loadingRecords:"Loading…",searchingProvince:"Searching Nova Scotia…",
@@ -77,7 +77,7 @@ const I18N={
   modeNoteAny:"Searches Nova Scotia's stocking records and fish survey records.",
   modeNoteStocked:"Only lakes with a stocking record for this species.",
   // Catch log
-  catchSpeciesPh:"Species e.g. Walleye",catchLengthPh:"Length cm",catchNotesPh:"Catch notes (optional)",
+  catchSpeciesPh:"Species e.g. Brook Trout",catchLengthPh:"Length cm",catchNotesPh:"Catch notes (optional)",
   tripNotesPh:"Trip notes",enterSpecies:"Enter the fish species.",minimumPh:"e.g. 2000",
   // Result cards
   badgeBestMatch:"Best Match",recordedNotStocked:"Recorded here (not stocked)",
@@ -122,8 +122,8 @@ const I18N={
   checklistLocked:"This trip has ended, so the checklist is kept as it was.",
   tripAlreadyOpen:"You already have a trip running on this lake — opened it instead.",
   lakeDepth:"Lake depth",
-  depthKnown:"Nova Scotia’s lake survey gives about {max} ft at the deepest point and about {mean} ft on average.",
-  depthUnknown:"This app has no depth for this lake. It holds survey depths for 1088 Nova Scotia lakes.",
+  depthKnown:"Nova Scotia’s lake survey gives about {max} at the deepest point and about {mean} on average.",
+  depthUnknown:"This app has no depth for this lake. It holds survey depths for 1052 Nova Scotia lakes.",
   depthNotForNav:"Depth figures vary in age and accuracy and must never be used for navigation.",
   accessNotLoaded:"The access-point list has not loaded. Reload the app — it is bundled, so it does not need a connection.",
   lakeMapLabel:"Map of this lake",
@@ -262,7 +262,7 @@ const I18N={
   stockingHistory:"Stocking History",fishingInfo:"Fishing information",
   fishingInfoText:"Stocking records are useful planning information, but fishing seasons, limits and exceptions can change. Check Nova Scotia\u2019s current regulations before fishing.",
   buyLicence:"Buy a Nova Scotia fishing licence",getDirections:"Get Directions",privacyPolicy:"Privacy policy",
-  trackDenied:"Track needs your location. Turn on Location for Stocked Lakes in this device's Settings.",trackWaiting:"Still looking for your position. Try again with a clear view of the sky.",catchNoLoc:"Catch saved, without a location. Your position was not available.",
+  trackDenied:"Track needs your location. Turn on Location for NS Lakes in this device's Settings.",trackWaiting:"Still looking for your position. Try again with a clear view of the sky.",catchNoLoc:"Catch saved, without a location. Your position was not available.",
   noLocDevice:"This device cannot share a location. Use the search box to find a lake by name.",yourLocation:"Your location",storageFull:"There is no room left to save on this device. Free up some space, or your last change may be lost.",
   backupFailed:"The backup could not be saved. Try again, or free up some space on the device.",backupSaved:"Saved a backup of your trips, catches, saved lakes, spots and trails.",
   restoreDone:"Restored your backup.",restoreBad:"That file is not a Stocked Lakes backup. Choose the .json file you exported.",
@@ -283,12 +283,12 @@ const I18N={
   language:"Language",english:"English",french:"Français",viewLake:"View Lake →",
   matchingStocked:"Matching fish stocked",mostRecent:"Most recent stocking",
   specialRule:"Special lake rule",officialRequired:"Official Nova Scotia rule required",
-  tagline:"Find stocked lakes. Know the rules. Plan the trip.",
+  tagline:"Find stocked lakes. Check the rules. Plan the trip.",
   help:"Help",about:"About",startExploring:"Start Exploring",
   onboardTitle:"Find your next Nova Scotia fishing lake",
   onboardText:"Search by distance, species and stocking history, then check the weather and maps before you go.",
   onboard1:"Choose a distance and species",onboard2:"Compare stocked lakes",onboard3:"Open a lake and verify the current rules",
-  helpTitle:"Help & About",helpFind:"Find Fish",helpFindText:"Use your location, distance, species, stocking year and quantity filters to find stocked lakes.",
+  helpTitle:"Help & About",helpFind:"Find Fish",helpFindText:"Use your location, distance, species and stocking year filters to find stocked lakes.",
   helpRules:"Regulations",helpRulesText:"This app does not show Nova Scotia catch limits, seasons or size restrictions. They are set by Recreational Fishing Area and by named water, and published in the Nova Scotia Anglers’ Handbook. Rather than guess a limit, the app links you to the handbook and to the province's regulations page.",
   helpTrips:"Trips & catches",helpTripsText:"Trip notes and catch logs are stored on this device. Save a backup below before you reset or change devices.",
   helpWeather:"Weather",helpWeatherText:"Weather forecasts and alerts come from Environment and Climate Change Canada. Weather information is for trip planning and safety, not a bite prediction.",
@@ -303,7 +303,7 @@ const I18N={
   appLink:"App link",appLinkNote:"Share Nova Scotia Stocked Lakes with someone.",
   copyLink:"Copy link",shareApp:"Share",linkCopied:"Link copied.",
   heroTitle:"Find your next fishing spot",searchPh:"Lake, town or species",search:"Search",
-  statLakesLbl:"Stocked lakes",statRecordsLbl:"Stocking records",statSpeciesLbl:"Species",statLatestLbl:"Latest year",
+  statLakesLbl:"Stocked waters",statRecordsLbl:"Stocking records",statSpeciesLbl:"Species",statLatestLbl:"Latest year",
   recentlyStocked:"Recently Stocked",recentlyStockedSub:"Newest records first",
   recentNear:"Recent Near Me",recentNearSub:"Newest stocked lakes close to you",
   regs2026:"Fishing Regulations",regs2026Sub:"Nova Scotia Anglers’ Handbook",
@@ -320,7 +320,7 @@ const I18N={
   moonWanCres:"Waning crescent",
   shareLake:"Share this lake",
   shareCopied:"Link copied \u2713",
-  shareFail:"Could not share \u2014 copy the link from the address bar",
+  shareFail:"Could not share. Try again.",
   stockedWord:"Stocked",
   notStockedLine:"Not a stocked lake. Fish here are wild or from stocking too old to be on record.",
   regsThisLake:"Limits & seasons",
@@ -328,7 +328,7 @@ const I18N={
   regsNoNumbers:"This app does not show a catch limit, season or size restriction for this water. They are set by Recreational Fishing Area and by named water, and they change. Rather than show a number that might be wrong, the app sends you to the province's own pages.",
   regsOpenGuide:"Open the Nova Scotia Anglers’ Handbook",
   regsStamp:"Nova Scotia Anglers’ Handbook • a new handbook is published each year",
-  regsSpecial:"Nova Scotia's fisheries data lists a special regulation for this water. Read its entry in the Anglers Guide before you fish — the general limits may not be the ones that apply here.",regsSpecialBtn:"Nova Scotia sportfishing laws and regulations",regsLimitsBtn:"Seasons and bag limits",
+  regsSpecial:"Nova Scotia's fisheries data lists a special regulation for this water. Read its entry in the Anglers’ Handbook before you fish. The general limits may not be the ones that apply here.",regsSpecialBtn:"Nova Scotia sportfishing laws and regulations",regsLimitsBtn:"Seasons and bag limits",
   advMbNote:"This app shows no fish consumption advice for this water. Nova Scotia publishes advice on eating freshwater fish. Check it before you eat your catch.",
   fishOnlineSub:"Provincial fisheries information",fishOnlineSub2:"Provincial fisheries information",
   lakesNearYou:"Lakes near you",sortedByDrive:"Sorted by how far you'd have to drive.",within:"Within",
@@ -408,7 +408,7 @@ const I18N={
   stockingData:"Stocking data",
   stockingDataNote:"Bundled with the app, so it opens without a network. Newer records arrive with app updates.",
   checkStockings:"Check for new stockings",checkingStockings:"Checking…",
-  asOf:"Nova Scotia stocking data as of",liveData:"Nova Scotia stocking data, loaded live."
+  asOf:"Nova Scotia stocking records up to",liveData:"Nova Scotia stocking data, loaded live."
  },
  fr:{
   // Camping (v7r)
@@ -455,7 +455,7 @@ const I18N={
   parksNearNote:"Distance à vol d’oiseau jusqu’à l’entrée du parc. Seuls les parcs provinciaux de camping et les deux parcs nationaux sont répertoriés. Voir le parc affiche les plans d’eau ensemencés aux alentours.",
   // Formulation des relev\u00e9s d'esp\u00e8ces \u2014 trois faits distincts, voir speciesGap().
   fishPresentHead:"Poissons dans ce lac",
-  fishPresentSub:"D’après les registres d’ensemencement de la Nouvelle-Écosse, de 1976 à 2025, et ses relevés de poissons. La plupart des relevés datent des années 1970 et 1980 : les poissons ont pu changer. Liste non exhaustive.",
+  fishPresentSub:"D’après les registres d’ensemencement de la Nouvelle-Écosse, de 1976 à 2025, et ses relevés de poissons. Le fichier d’ensemencement ne contient rien pour 2017 et 2018. La plupart des relevés datent des années 1970 et 1980 : les poissons ont pu changer. Liste non exhaustive.",
   fishPresentSeparate:"Distinct de l'historique d'ensemencement ci-dessous.",
   fishPresentTap:"Touchez une esp\u00e8ce pour un lien vers les r\u00e8gles en vigueur.",
   surveyNone:"Aucun ensemencement ni relevé de poissons n’est au dossier ici pour ce lac. Cela signifie qu’il n’y a pas de données, et non que le lac est vide.",
@@ -468,7 +468,7 @@ const I18N={
   metaUnidentified:"Esp\u00e8ce non pr\u00e9cis\u00e9e",
   speciesRecordedOne:"esp\u00e8ce r\u00e9pertori\u00e9e",
   speciesRecordedMany:"esp\u00e8ces r\u00e9pertori\u00e9es",
-  maxDepth:"Profondeur maximale",depthMaxOnly:"Le relevé des lacs de la Nouvelle-Écosse indique environ {max} pi au point le plus profond.",depthNote:"Profondeur tirée du relevé des lacs de la Nouvelle-Écosse. Bien des relevés datent de plusieurs décennies et le niveau de l’eau change : à titre indicatif.",meanDepth:"Profondeur moyenne",surfaceArea:"Superficie",
+  maxDepth:"Profondeur maximale",depthMaxOnly:"Le relevé des lacs de la Nouvelle-Écosse indique environ {max} au point le plus profond.",depthNote:"Profondeur tirée du relevé des lacs de la Nouvelle-Écosse. Bien des relevés datent de plusieurs décennies et le niveau de l’eau change : à titre indicatif.",meanDepth:"Profondeur moyenne",surfaceArea:"Superficie",
   waterClarity:"Transparence de l'eau",thermalRegime:"R\u00e9gime thermique",
   // Lignes d'\u00e9tat et de progression
   loadingData:"Chargement des donn\u00e9es de la Nouvelle-Écosse\u2026",loadingRecords:"Chargement\u2026",
@@ -484,7 +484,7 @@ const I18N={
   modeNoteAny:"Recherche dans les registres d’ensemencement et les relevés de poissons de la Nouvelle-Écosse.",
   modeNoteStocked:"Seuls les lacs ayant un registre d'ensemencement pour cette esp\u00e8ce.",
   // Journal de p\u00eache
-  catchSpeciesPh:"Esp\u00e8ce, p. ex. dor\u00e9 jaune",catchLengthPh:"Longueur cm",catchNotesPh:"Notes sur la capture (facultatif)",
+  catchSpeciesPh:"Espèce, p. ex. omble de fontaine",catchLengthPh:"Longueur cm",catchNotesPh:"Notes sur la capture (facultatif)",
   tripNotesPh:"Notes de sortie",enterSpecies:"Entrez l'esp\u00e8ce de poisson.",minimumPh:"p. ex. 2000",
   // Fiches de r\u00e9sultats
   badgeBestMatch:"Meilleure correspondance",recordedNotStocked:"R\u00e9pertori\u00e9 ici (non ensemenc\u00e9)",
@@ -529,8 +529,8 @@ const I18N={
   checklistLocked:"Cette sortie est terminée; la liste est conservée telle quelle.",
   tripAlreadyOpen:"Une sortie est déjà en cours sur ce lac — elle a été ouverte.",
   lakeDepth:"Profondeur du lac",
-  depthKnown:"Le relevé des lacs de la Nouvelle-Écosse indique environ {max} pi au point le plus profond et environ {mean} pi en moyenne.",
-  depthUnknown:"Cette application n’a pas la profondeur de ce lac. Elle contient les profondeurs relevées de 1088 lacs de la Nouvelle-Écosse.",
+  depthKnown:"Le relevé des lacs de la Nouvelle-Écosse indique environ {max} au point le plus profond et environ {mean} en moyenne.",
+  depthUnknown:"Cette application n’a pas la profondeur de ce lac. Elle contient les profondeurs relevées de 1052 lacs de la Nouvelle-Écosse.",
   depthNotForNav:"Les profondeurs varient en âge et en précision et ne doivent jamais servir à la navigation.",
   accessNotLoaded:"La liste des accès de pêche de la Nouvelle-Écosse n’est pas chargée. Elle exige une connexion et peut donc être indisponible au lac.",
   lakeMapLabel:"Carte de ce lac",
@@ -669,7 +669,7 @@ const I18N={
   stockingHistory:"Historique d'ensemencement",fishingInfo:"Renseignements sur la p\u00eache",
   fishingInfoText:"Les donn\u00e9es d'ensemencement aident \u00e0 planifier, mais les saisons, les limites et les exceptions peuvent changer. V\u00e9rifiez les r\u00e8glements en vigueur en Nouvelle-Écosse avant de p\u00eacher.",
   buyLicence:"Acheter un permis de pêche de la Nouvelle-Écosse",getDirections:"Itin\u00e9raire",privacyPolicy:"Politique de confidentialit\u00e9",
-  trackDenied:"Suivi a besoin de votre position. Activez la localisation pour Stocked Lakes dans les R\u00e9glages de l\u2019appareil.",trackWaiting:"Recherche de votre position en cours. R\u00e9essayez l\u00e0 o\u00f9 le ciel est d\u00e9gag\u00e9.",catchNoLoc:"Prise enregistr\u00e9e, sans position. Votre position n\u2019\u00e9tait pas disponible.",
+  trackDenied:"Suivi a besoin de votre position. Activez la localisation pour NS Lakes dans les Réglages de l’appareil.",trackWaiting:"Recherche de votre position en cours. R\u00e9essayez l\u00e0 o\u00f9 le ciel est d\u00e9gag\u00e9.",catchNoLoc:"Prise enregistr\u00e9e, sans position. Votre position n\u2019\u00e9tait pas disponible.",
   noLocDevice:"Cet appareil ne peut pas indiquer sa position. Cherchez un lac par son nom.",yourLocation:"Votre position",storageFull:"Il n\u2019y a plus de place sur cet appareil. Lib\u00e9rez de l\u2019espace, sinon votre dernier changement pourrait \u00eatre perdu.",
   backupFailed:"La sauvegarde n\u2019a pas pu \u00eatre enregistr\u00e9e. R\u00e9essayez ou lib\u00e9rez de l\u2019espace sur l\u2019appareil.",backupSaved:"Sauvegarde de vos sorties, prises, lacs enregistr\u00e9s, lieux et parcours effectu\u00e9e.",
   restoreDone:"Votre sauvegarde est restaur\u00e9e.",restoreBad:"Ce fichier n\u2019est pas une sauvegarde de Stocked Lakes. Choisissez le fichier .json que vous avez export\u00e9.",
@@ -690,12 +690,12 @@ const I18N={
   language:"Langue",english:"English",french:"Français",viewLake:"Voir le lac →",
   matchingStocked:"Poissons ensemencés correspondants",mostRecent:"Ensemencement le plus récent",
   specialRule:"Règle spéciale pour ce plan d’eau",officialRequired:"Règlement officiel de la Nouvelle-Écosse requis",
-  tagline:"Trouvez des lacs ensemencés. Connaissez les règles. Planifiez votre sortie.",
+  tagline:"Trouvez des lacs ensemencés. Vérifiez les règles. Planifiez votre sortie.",
   help:"Aide",about:"À propos",startExploring:"Commencer",
   onboardTitle:"Trouvez votre prochain lac de pêche en Nouvelle-Écosse",
   onboardText:"Recherchez par distance, espèce et historique d’ensemencement, puis vérifiez la météo et les cartes avant de partir.",
   onboard1:"Choisissez une distance et une espèce",onboard2:"Comparez les lacs ensemencés",onboard3:"Ouvrez un lac et vérifiez les règles actuelles",
-  helpTitle:"Aide et à propos",helpFind:"Trouver du poisson",helpFindText:"Utilisez votre position, la distance, l’espèce, l’année et la quantité d’ensemencement pour trouver des lacs.",
+  helpTitle:"Aide et à propos",helpFind:"Trouver du poisson",helpFindText:"Utilisez votre position, la distance, l’espèce et l’année d’ensemencement pour trouver des lacs.",
   helpRules:"Règlements",helpRulesText:"Cette application n’affiche pas les limites de prises, les saisons ni les restrictions de taille de la Nouvelle-Écosse. Elles sont fixées par zone de pêche récréative et par plan d’eau, et publiées dans le guide du pêcheur (Anglers’ Handbook). L’application ne devine aucune limite : elle vous renvoie au guide et à la page des règlements de la province.",
   helpTrips:"Sorties et prises",helpTripsText:"Les notes de sortie et les prises sont enregistrées sur cet appareil. Enregistrez une copie ci-dessous avant de changer d’appareil.",
   helpWeather:"Météo",helpWeatherText:"Les prévisions et alertes météo proviennent d’Environnement et Changement climatique Canada. Elles servent à la planification et à la sécurité, pas à prédire les prises.",
@@ -710,7 +710,7 @@ const I18N={
   appLink:"Lien de l'application",appLinkNote:"Partagez Nova Scotia Stocked Lakes avec quelqu'un.",
   copyLink:"Copier le lien",shareApp:"Partager",linkCopied:"Lien copié.",
   heroTitle:"Trouvez votre prochain coin de p\u00eache",searchPh:"Lac, ville ou esp\u00e8ce",search:"Rechercher",
-  statLakesLbl:"Lacs ensemenc\u00e9s",statRecordsLbl:"Ensemencements",statSpeciesLbl:"Esp\u00e8ces",statLatestLbl:"Derni\u00e8re ann\u00e9e",
+  statLakesLbl:"Plans d’eau ensemencés",statRecordsLbl:"Ensemencements",statSpeciesLbl:"Esp\u00e8ces",statLatestLbl:"Derni\u00e8re ann\u00e9e",
   recentlyStocked:"Ensemenc\u00e9s r\u00e9cemment",recentlyStockedSub:"Les plus r\u00e9cents d'abord",
   recentNear:"R\u00e9cents pr\u00e8s de moi",recentNearSub:"Lacs ensemenc\u00e9s r\u00e9cemment, pr\u00e8s de vous",
   regs2026:"R\u00e8glements de p\u00eache",regs2026Sub:"Guide du pêcheur de la Nouvelle-Écosse",
@@ -727,7 +727,7 @@ const I18N={
   moonWanCres:"Dernier croissant",
   shareLake:"Partager ce lac",
   shareCopied:"Lien copi\u00e9 \u2713",
-  shareFail:"Partage impossible \u2014 copiez le lien depuis la barre d'adresse",
+  shareFail:"Partage impossible. Réessayez.",
   stockedWord:"Ensemenc\u00e9",
   notStockedLine:"Lac non ensemenc\u00e9. Les poissons pr\u00e9sents sont sauvages ou issus d'ensemencements trop anciens pour figurer au registre.",
   regsThisLake:"Limites et saisons",
@@ -735,7 +735,7 @@ const I18N={
   regsNoNumbers:"Cette application n’affiche ni limite de prises, ni saison, ni restriction de taille pour ce plan d’eau. Elles sont fixées par zone de pêche récréative et par plan d’eau, et elles changent. Plutôt que d’afficher un chiffre qui pourrait être faux, l’application vous renvoie aux pages de la province.",
   regsOpenGuide:"Ouvrir le guide du pêcheur de la Nouvelle-Écosse",
   regsStamp:"Guide du pêcheur de la Nouvelle-Écosse • un nouveau guide paraît chaque année",
-  regsSpecial:"Les données de la Nouvelle-Écosse signalent un règlement spécial pour ce plan d’eau. Lisez son entrée dans le guide de pêche avant de pêcher — les limites générales ne sont peut-être pas celles qui s’appliquent ici.",regsSpecialBtn:"Lois et règlements de pêche sportive de la Nouvelle-Écosse",regsLimitsBtn:"Saisons et limites de prises",
+  regsSpecial:"Les données de la Nouvelle-Écosse signalent un règlement spécial pour ce plan d’eau. Lisez son entrée dans le guide du pêcheur (Anglers’ Handbook) avant de pêcher. Les limites générales ne sont peut-être pas celles qui s’appliquent ici.",regsSpecialBtn:"Lois et règlements de pêche sportive de la Nouvelle-Écosse",regsLimitsBtn:"Saisons et limites de prises",
   advMbNote:"Cette application n’affiche aucun conseil de consommation pour ce plan d’eau. La Nouvelle-Écosse publie des conseils sur la consommation des poissons d’eau douce. Consultez-les avant de manger vos prises.",
   fishOnlineSub:"Renseignements gouvernementaux sur les lacs",fishOnlineSub2:"Renseignements et cartes du gouvernement",
   lakesNearYou:"Lacs pr\u00e8s de vous",sortedByDrive:"Tri\u00e9s selon la distance \u00e0 parcourir.",within:"Dans un rayon de",
@@ -814,7 +814,7 @@ const I18N={
   stockingData:"Donn\u00e9es d'ensemencement",
   stockingDataNote:"Incluses dans l'application, qui s'ouvre donc sans réseau. Les nouvelles données arrivent avec les mises à jour de l'application.",
   checkStockings:"Vérifier les nouveaux ensemencements",checkingStockings:"Vérification…",
-  asOf:"Données d'ensemencement de la Nouvelle-Écosse au",liveData:"Données d'ensemencement de la Nouvelle-Écosse, chargées en direct."
+  asOf:"Registres d’ensemencement de la Nouvelle-Écosse jusqu’au",liveData:"Données d'ensemencement de la Nouvelle-Écosse, chargées en direct."
  }
 };
 let appLang=localStorage.getItem("nssl-language")||"en";
@@ -867,7 +867,7 @@ function translateStaticUI(){
    shared engine is the way it is, and some now read "NOVA SCOTIA" because the
    province name was swapped throughout. Saved-data names start "nssl-" so the
    test sites can share one web address without reading each other's trips. */
-const APP_VERSION="ns-v1a";
+const APP_VERSION="ns-v1b";
 const NS_FISHING_HOME="https://novascotia.ca/fish/sportfishing/laws-regs/";
 const NS_ANGLERS_GUIDE="https://www.novascotia.ca/documents/anglers-handbook";
 const NS_LIMITS="https://www.novascotia.ca/documents/anglers-handbook";
@@ -1460,6 +1460,14 @@ let detailMap=null,detailMarker=null,detailBase=null;
 /* Which lake the detail sheet is currently showing. */
 let detailLakeKey=null;
 /* Survey depths arrive in metres and are shown in whole feet. */
+/* NOVA SCOTIA: metres under Metric, feet under Imperial ("pi" in French). */
+function depthTxt(m){
+ const n=Number(m);
+ if(!Number.isFinite(n)||n<=0)return null;
+ if(currentUnits()==="imperial")return depthFt(n)+(appLang==="fr"?"\u00a0pi":" ft");
+ const v=String(Math.round(n*10)/10);
+ return (appLang==="fr"?v.replace(".",","):v)+"\u00a0m";
+}
 function depthFt(m){
  const n=Number(m);
  if(!Number.isFinite(n)||n<=0)return null;
@@ -3690,7 +3698,7 @@ function render(){
   ].join("");
   const meta=where+(l.stocked
    ?`<span>${num(latestFish)} stocked</span><span>${l.records.length} record${l.records.length===1?"":"s"}</span>`
-   :`<span>${surveyMetaLabel(l)}</span>${depthFt(l.depthMax)?`<span>${depthFt(l.depthMax)} ft deep</span>`:""}`);
+   :`<span>${surveyMetaLabel(l)}</span>${depthFt(l.depthMax)?`<span>${t("maxDepth")} ${depthTxt(l.depthMax)}</span>`:""}`);
   return `<article class="record" data-i="${i}"><div class="topline"><div><h4>${esc(l.name)}</h4><div class="species">${head}</div></div><div class="cardactions">${pill}<button class="star ${fav?"saved":""}" data-fav="${esc(l.key)}" aria-label="Favourite">${fav?"★":"☆"}</button>${CAMP_CHEVRON}</div></div><div class="meta">${meta}</div></article>`;
  }).join("")||`<div class="record empty">${emptyMessage()}</div>`;
  /* The species plate used to live in Find Fish, which no longer exists. It
@@ -4085,8 +4093,8 @@ function surveyMetaLabel(l){
 function presentBlock(l){
  const sp=anglerSpecies(l.present);
  const facts=[
-  depthFt(l.depthMax)?[t("maxDepth"),depthFt(l.depthMax)+" ft"]:null,
-  depthFt(l.depthMean)?[t("meanDepth"),depthFt(l.depthMean)+" ft"]:null,
+  depthFt(l.depthMax)?[t("maxDepth"),depthTxt(l.depthMax)]:null,
+  depthFt(l.depthMean)?[t("meanDepth"),depthTxt(l.depthMean)]:null,
   l.areaHa?[t("surfaceArea"),num(l.areaHa)+" ha"]:null,
   l.clarity?[t("waterClarity"),l.clarity+" m"]:null,
   l.thermal?[t("thermalRegime"),thermalLabel(l.thermal)]:null
@@ -4140,7 +4148,7 @@ ${presentBlock(l)}
  <div id="lake-rules" class="tabAnchor"></div>${fullRegCard(l,l.species[0]||"Fish")}
  <div id="lake-eating" class="tabAnchor"></div><div class="infoCard"><h3>\u{1F37D}\uFE0F ${t("eatingGuide")}</h3>${advisoryPanel(l)}</div>
  <div id="lake-species" class="tabAnchor"></div>
- <div id="lake-depth" class="tabAnchor"></div><div class="infoCard"><h3>🌊 ${t("lakeDepth")}</h3><p>${depthFt(l.depthMax)?t(depthFt(l.depthMean)?"depthKnown":"depthMaxOnly").replace("{max}",esc(depthFt(l.depthMax))).replace("{mean}",esc(depthFt(l.depthMean))):t("depthUnknown")}</p><p class="helpNote">${t("depthNotForNav")}</p></div>
+ <div id="lake-depth" class="tabAnchor"></div><div class="infoCard"><h3>🌊 ${t("lakeDepth")}</h3><p>${depthFt(l.depthMax)?t(depthFt(l.depthMean)?"depthKnown":"depthMaxOnly").replace("{max}",esc(depthTxt(l.depthMax))).replace("{mean}",esc(depthTxt(l.depthMean)||"")):t("depthUnknown")}</p><p class="helpNote">${t("depthNotForNav")}</p></div>
  <div id="lake-stocking" class="tabAnchor"></div>${l.records.length?`<h3>${t("stockingHistory")}</h3>`:""}<div class="history">${history}</div>
  ${accessCard(l)}
  <div id="lake-camping" class="tabAnchor"></div>${lakeCampingCard(l)}
@@ -5771,7 +5779,7 @@ function importMyData(file){
  r.onload=()=>{
   let d=null;
   try{d=JSON.parse(r.result)}catch(e){}
-  if(!d||typeof d!=="object"||!["trips","favorites","spots","trails","savedTrails","favParks"].some(k=>d[k]&&typeof d[k]==="object"))return toast(t("restoreBad"));
+  if(!d||typeof d!=="object"||!["trips","favorites","spots","trails","savedTrails","favParks"].some(k=>d[k]&&typeof d[k]==="object")||(d.app&&d.app!=="Nova Scotia Stocked Lakes"))return toast(t("restoreBad"));
   const spotsIn=o=>Object.values(o&&typeof o==="object"?o:{}).reduce((n,x)=>n+(Array.isArray(x)?x.length:0),0);
   const len=x=>Array.isArray(x)?x.length:0;
   const here=[trips.length,favoriteKeys.size,spotsIn(savedSpots)];
@@ -6029,7 +6037,7 @@ function lakeShareText(l){
   if(sp||yr)lines.push([t("stockedWord"),sp,yr].filter(Boolean).join(" "));
  }
  const facts=[];
- if(l.depthMax)facts.push(t("maxDepth")+" "+depthFt(l.depthMax)+" ft");
+ if(l.depthMax)facts.push(t("maxDepth")+" "+depthTxt(l.depthMax));
  if(facts.length)lines.push(facts.join(" \u00b7 "));
  lines.push(lakeShareUrl(l));
  return lines.join("\n");
