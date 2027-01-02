@@ -68,7 +68,7 @@
 <section id="campingView" class="campingView" data-show="explore"></section>
 <section class="hero" data-show="explore">
   <h2 data-i18n="heroTitle">Find your next fishing spot</h2>
-  <p id="brandTagline">Find stocked lakes. Know the rules. Plan the trip.</p>
+  <p id="brandTagline">Find stocked lakes. Check the rules. Plan the trip.</p>
   <div class="searchrow">
     <input id="search" type="search" enterkeyhint="search" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" placeholder="Lake, town or species" data-i18n-ph="searchPh">
     <button id="searchBtn" data-i18n="search">Search</button>
@@ -137,8 +137,10 @@
 </section>
 
 
+<section id="planView" data-show="trips" hidden></section>
 <div class="sectiontitle" data-show="explore favorites trips"><h3 id="listTitle">Explore Nova Scotia lakes</h3><span id="count" data-i18n="loading">Loading…</span></div>
 <section id="results" class="results" data-show="explore favorites trips"></section>
+<section id="planPast" data-show="trips" hidden></section>
 
 <section class="mapcontrols" data-show="explore">
   <!-- NOVA SCOTIA: zone-boundary toggle hidden. Nova Scotia publishes no zone
@@ -214,7 +216,7 @@
     <h2 id="onboardTitle" data-i18n="onboardTitle">Find your next Nova Scotia fishing lake</h2>
     <p id="onboardText">Search by distance, species and stocking history, then check the weather and maps before you go.</p>
     <div class="dashboard onboardStats" id="dashboard" aria-label="Dataset summary" aria-live="polite">
-      <div><strong id="statLakes">—</strong><span data-i18n="statLakesLbl">Stocked lakes</span></div>
+      <div><strong id="statLakes">—</strong><span data-i18n="statLakesLbl">Stocked waters</span></div>
       <div><strong id="statRecords">—</strong><span data-i18n="statRecordsLbl">Stocking records</span></div>
       <div><strong id="statSpecies">—</strong><span data-i18n="statSpeciesLbl">Species</span></div>
       <div><strong id="statLatest">—</strong><span data-i18n="statLatestLbl">Latest year</span></div>
